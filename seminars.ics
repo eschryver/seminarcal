@@ -894,12 +894,12 @@ UID:ECO_SEMINAR-b34b067b-6515-5f84-b6b7-6e8fc704f446
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Macroeconomics
-DESCRIPTION:<b>Title:</b> TBD\n<b>Institution:</b> McGill University\n<b>Series:</b> Macroeconomics\n<b>Organizers:</b> Sebastian Dyrda\, Burhanettin Kuruscu\n<b>Speaker link:</b> https://www.mcgill.ca/economics/markus-poschke\n
+DESCRIPTION:<b>Title:</b> <a href="https://markus-poschke.research.mcgill.ca/papers/GDGP_LS.pdf">The Gender Division of Work Across Countries(joint with CHARLES GOTTLIEB\, CHERYL DOSS\, DOUGLAS GOLLIN)</a>\n<b>Institution:</b> McGill University\n<b>Series:</b> Macroeconomics\n<b>Organizers:</b> Sebastian Dyrda\, Burhanettin Kuruscu\n<b>Speaker link:</b> https://www.mcgill.ca/economics/markus-poschke\n
 DTEND:20261203T173000Z
 LOCATION:GE 106
 DTSTART:20261203T161000Z
 SUMMARY:Markus Poschke
-UID:ECO_SEMINAR-2a13c470-29ad-5c35-86ad-ea1f29b73fd9
+UID:ECO_SEMINAR-a7a7050e-f80c-548b-b2d3-d82835584a1a
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
