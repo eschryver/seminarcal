@@ -948,30 +948,30 @@ UID:ECO_SEMINAR-613db7b7-ae9e-5e9e-b8b0-94a00855b318
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Theory workshop
-DESCRIPTION:<b>Title:</b> TBA\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Theory workshop\n<b>Organizers:</b> Yoram Halevy\, Xianwen Shi\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> Rating Design with Interpersonal Projection\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Theory workshop\n<b>Organizers:</b> Yoram Halevy\, Xianwen Shi\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261209T170000Z
 LOCATION:GE 106
 DTSTART:20261209T163000Z
 SUMMARY:Alim Faraji
-UID:ECO_SEMINAR-e965a778-f1da-5353-9753-4643fd573b0d
+UID:ECO_SEMINAR-585d525b-f0a2-5914-afe0-b5a4fa24f4be
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Theory workshop
-DESCRIPTION:<b>Title:</b> TBA\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Theory workshop\n<b>Organizers:</b> Yoram Halevy\, Xianwen Shi\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> Formalizing Safety Properties for AI\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Theory workshop\n<b>Organizers:</b> Yoram Halevy\, Xianwen Shi\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261209T173500Z
 LOCATION:GE 106
 DTSTART:20261209T171000Z
 SUMMARY:Rubi Hudson
-UID:ECO_SEMINAR-ad8035dc-3a2c-536d-acad-2670e70d1b17
+UID:ECO_SEMINAR-382ab9fc-15f4-5993-8de9-973ac40d4777
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Theory workshop
-DESCRIPTION:<b>Title:</b> TBA\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Theory workshop\n<b>Organizers:</b> Yoram Halevy\, Xianwen Shi\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> Dynamic Share Auctions with Storage\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Theory workshop\n<b>Organizers:</b> Yoram Halevy\, Xianwen Shi\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261209T180000Z
 LOCATION:GE 106
 DTSTART:20261209T173500Z
 SUMMARY:Krithika Ragupathi
-UID:ECO_SEMINAR-891aeec2-daef-5260-8ac2-7e19e100222c
+UID:ECO_SEMINAR-c19de5e1-f4ba-5733-8149-8009ab37ac4b
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
