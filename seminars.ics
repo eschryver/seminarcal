@@ -1064,6 +1064,15 @@ SUMMARY:Nikhil Vellodi
 UID:ECO_SEMINAR-38a2bdf8-d74e-55c3-b33b-bb3505786dae
 END:VEVENT
 BEGIN:VEVENT
+CATEGORIES:ECO_SEMINAR,Financial economics
+DESCRIPTION:<b>Title:</b> TBD\n<b>Institution:</b> University of Chicago\n<b>Series:</b> Financial economics\n<b>Organizers:</b> Michael Boutros\, Adriano Macedo\, Anton Tsoy\n<b>Speaker link:</b> https://www.antoniocoppola.org/\n
+DTEND:20270303T203000Z
+LOCATION:GE 106
+DTSTART:20270303T190000Z
+SUMMARY:Antonio Coppola
+UID:ECO_SEMINAR-1b908271-601b-5c48-a15e-e29750168aa0
+END:VEVENT
+BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Economic theory
 DESCRIPTION:<b>Title:</b> TBD\n<b>Institution:</b> Pompeu Fabra University\n<b>Series:</b> Economic theory\n<b>Organizers:</b> Itai Arieli\, Zi Yang Kang\n<b>Speaker link:</b> https://larbialaoui.com/\n
 DTEND:20270309T173000Z
