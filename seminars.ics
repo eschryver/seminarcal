@@ -12,7 +12,7 @@ UID:ECO_SEMINAR-f743d144-0cea-58d7-9eb0-f43939034cb0
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> When Low-Carbon Incentives Do Not Reduce Emissions: Evidence from Brazil’s RenovaBio\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> When Low-Carbon Incentives Do Not Reduce Emissions: Evidence from Brazil’s RenovaBio\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\, Kay Saunders\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20260910T174500Z
 LOCATION:GE 106
 DTSTART:20260910T164500Z
@@ -39,7 +39,7 @@ UID:ECO_SEMINAR-555abefb-68f6-52f0-a571-cd83bcfdcef1
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Empirical microeconomics
-DESCRIPTION:<b>Title:</b> The American Dream over the Long Run\n<b>Institution:</b> Stanford University\n<b>Series:</b> Empirical microeconomics\n<b>Organizers:</b> Robert Gillezeau\, Tianyi Wang\n<b>Speaker link:</b> https://ranabr.people.stanford.edu/\n
+DESCRIPTION:<b>Title:</b> The American Dream over the Long Run\n<b>Institution:</b> Stanford University\n<b>Series:</b> Empirical microeconomics\n<b>Organizers:</b> Robert Gillezeau\, Kay Saunders\, Tianyi Wang\n<b>Speaker link:</b> https://ranabr.people.stanford.edu/\n
 DTEND:20260915T193000Z
 LOCATION:GE 106
 DTSTART:20260915T181000Z
@@ -48,7 +48,7 @@ UID:ECO_SEMINAR-16eb3be3-3dda-55d2-95e2-a0a4dbf920d7
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> Assortment Policy and Fresh Produce: How Far Can It Move Consumption?\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> Assortment Policy and Fresh Produce: How Far Can It Move Consumption?\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\, Kay Saunders\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20260917T174500Z
 LOCATION:GE 106
 DTSTART:20260917T164500Z
@@ -75,7 +75,7 @@ UID:ECO_SEMINAR-f3c0ecae-89b6-545c-a789-c903476a78ca
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> Which Green Technology to Subsidize? Evidence from Electric Vehicles in South Korea\n<b>Institution:</b> KU Leuven\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Industrial organization\, Yizhou Jin\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://sites.google.com/site/frankverbo/home\n
+DESCRIPTION:<b>Title:</b> Which Green Technology to Subsidize? Evidence from Electric Vehicles in South Korea\n<b>Institution:</b> KU Leuven\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Industrial organization\, Yizhou Jin\, Kay Saunders\, Regina Seibel\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://sites.google.com/site/frankverbo/home\n
 DTEND:20260921T203000Z
 LOCATION:RT 147
 DTSTART:20260921T191000Z
@@ -93,12 +93,12 @@ UID:ECO_SEMINAR-33a1c4c1-998c-5b49-ab6d-af5cbb0257b0
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Development economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/index/research/downloadSeminarFile/26025">Identity Uncertainty(joint with Anujit Chakraborty\, Arkadev Ghosh\, Gareth Nellis)</a>\n<b>Institution:</b> University of British Columbia\n<b>Series:</b> Development economics\n<b>Organizers:</b> Ceren Baysan\, Arthur Blouin\n<b>Speaker link:</b> https://mattjlowe.github.io/\n
+DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/research/seminars/26025/paper">Identity Uncertainty(joint with Anujit Chakraborty\, Arkadev Ghosh\, Gareth Nellis)</a>\n<b>Institution:</b> University of British Columbia\n<b>Series:</b> Development economics\n<b>Organizers:</b> Ceren Baysan\, Arthur Blouin\n<b>Speaker link:</b> https://mattjlowe.github.io/\n
 DTEND:20260922T193000Z
 LOCATION:GE 106
 DTSTART:20260922T181000Z
 SUMMARY:Matthew Lowe
-UID:ECO_SEMINAR-4de8863e-58c0-544d-82a8-15b4911b1b58
+UID:ECO_SEMINAR-7e5158c3-c083-5242-a934-599a070fc509
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Behavioural economics,ECO_SEMINAR
@@ -120,7 +120,7 @@ UID:ECO_SEMINAR-db612896-f65c-55d8-a1f7-aacdc2f94c39
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> The Impact of On-Street Charging Stations on EV Adoption(joint with Hugo Cordeau\, Katalin Springel)\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> The Impact of On-Street Charging Stations on EV Adoption(joint with Hugo Cordeau\, Katalin Springel)\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20260924T183500Z
 LOCATION:GE 106
 DTSTART:20260924T181000Z
@@ -147,7 +147,7 @@ UID:ECO_SEMINAR-6aa408d0-91c8-5427-9182-17edc91f63f8
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> Dynamic Demand in Retail Gasoline Markets\n<b>Institution:</b> University of Melbourne\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Victor Aguirregabiria\n<b>Speaker link:</b> https://sites.google.com/view/dprbyrne/home\n
+DESCRIPTION:<b>Title:</b> Dynamic Demand in Retail Gasoline Markets\n<b>Institution:</b> University of Melbourne\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Victor Aguirregabiria\, Regina Seibel\n<b>Speaker link:</b> https://sites.google.com/view/dprbyrne/home\n
 DTEND:20260928T203000Z
 LOCATION:RT 147
 DTSTART:20260928T191000Z
@@ -156,21 +156,12 @@ UID:ECO_SEMINAR-673072ed-231a-56a8-b979-1ea40e93da2b
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Economic theory
-DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/index/research/downloadSeminarFile/25995">Exploitation Payoffs and Incentives for Exploration(joint with Jangwoo Lee)</a>\n<b>Institution:</b> University of Texas at Austin McCombs School of Business\n<b>Series:</b> Economic theory\n<b>Organizers:</b> Itai Arieli\, Zi Yang Kang\n<b>Speaker link:</b> https://sites.google.com/site/wfuchs/\n
+DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/research/seminars/25995/paper">Exploitation Payoffs and Incentives for Exploration(joint with Jangwoo Lee)</a>\n<b>Institution:</b> University of Texas at Austin McCombs School of Business\n<b>Series:</b> Economic theory\n<b>Organizers:</b> Itai Arieli\, Zi Yang Kang\n<b>Speaker link:</b> https://sites.google.com/site/wfuchs/\n
 DTEND:20260929T163000Z
 LOCATION:GE 106
 DTSTART:20260929T151000Z
 SUMMARY:Willie Fuchs
-UID:ECO_SEMINAR-fa6d2d48-8fca-57f5-a947-edd806074d02
-END:VEVENT
-BEGIN:VEVENT
-CATEGORIES:ECO_SEMINAR,International trade
-DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/index/research/downloadSeminarFile/25970">Suez(joint with Christopher M. Meissner and Nikolaus Wolf)</a>\n<b>Institution:</b> National University of Singapore\n<b>Series:</b> International trade\n<b>Organizers:</b> Peter Morrow\n<b>Speaker link:</b> https://davidjacks.org/\n
-DTEND:20260930T163000Z
-LOCATION:RT 151
-DTSTART:20260930T151000Z
-SUMMARY:David Jacks
-UID:ECO_SEMINAR-57b0287c-2c7c-5994-851b-1f7970a6e2af
+UID:ECO_SEMINAR-a165eba9-9a2c-5273-b60d-97ad2184b6fc
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Behavioural economics,ECO_SEMINAR
@@ -182,8 +173,17 @@ SUMMARY:Todd Kaplan
 UID:ECO_SEMINAR-8eb29120-5ac3-511e-8169-1949271ab531
 END:VEVENT
 BEGIN:VEVENT
+CATEGORIES:ECO_SEMINAR,International trade
+DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/research/seminars/25970/paper">Suez(joint with Christopher M. Meissner and Nikolaus Wolf)</a>\n<b>Institution:</b> National University of Singapore\n<b>Series:</b> International trade\n<b>Organizers:</b> Peter Morrow\n<b>Speaker link:</b> https://davidjacks.org/\n
+DTEND:20260930T163000Z
+LOCATION:RT 151
+DTSTART:20260930T151000Z
+SUMMARY:David Jacks
+UID:ECO_SEMINAR-a75fb2f9-3ae2-5c62-8c7e-c044343bea38
+END:VEVENT
+BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Financial economics
-DESCRIPTION:<b>Title:</b> <a href="https://conference.nber.org/conf_papers/f239726/f239726.pdf">Deposit Competition Beyond Rates(joint with Matteo Benetton\, Benjamin Hebert)</a>\n<b>Institution:</b> UC Berkeley\n<b>Series:</b> Financial economics\n<b>Organizers:</b> Michael Boutros\n<b>Speaker link:</b> https://sites.google.com/view/timothymcquade/home\n
+DESCRIPTION:<b>Title:</b> <a href="https://conference.nber.org/conf_papers/f239726/f239726.pdf">Deposit Competition Beyond Rates(joint with Matteo Benetton\, Benjamin Hebert)</a>\n<b>Institution:</b> UC Berkeley\n<b>Series:</b> Financial economics\n<b>Organizers:</b> Michael Boutros\, Kay Saunders\n<b>Speaker link:</b> https://sites.google.com/view/timothymcquade/home\n
 DTEND:20260930T193000Z
 LOCATION:GE 106
 DTSTART:20260930T181000Z
@@ -201,7 +201,7 @@ UID:ECO_SEMINAR-b25349f5-9fcd-5cbe-a4ca-747f18a3f26b
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\, Kay Saunders\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261001T174500Z
 LOCATION:GE 106
 DTSTART:20261001T164500Z
@@ -210,7 +210,7 @@ UID:ECO_SEMINAR-07b9652a-d2af-5e6a-a884-6c473b902b39
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> Economic disparities in a warming world: a meta-analysis of GDP impacts\n<b>Institution:</b> University of Delaware\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://existencia.org/pro/\n
+DESCRIPTION:<b>Title:</b> Economic disparities in a warming world: a meta-analysis of GDP impacts\n<b>Institution:</b> University of Delaware\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://existencia.org/pro/\n
 DTEND:20261001T193000Z
 LOCATION:GE 106
 DTSTART:20261001T181000Z
@@ -228,7 +228,7 @@ UID:ECO_SEMINAR-80862359-31dc-51ce-a494-040f50520977
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> What Prevents Health Insurance Take-up? Quantifying Frictions and Policy Responses\n<b>Institution:</b> Northwestern University\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Victor Aguirregabiria\n<b>Speaker link:</b> https://sites.northwestern.edu/ieh758/\n
+DESCRIPTION:<b>Title:</b> What Prevents Health Insurance Take-up? Quantifying Frictions and Policy Responses\n<b>Institution:</b> Northwestern University\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Victor Aguirregabiria\, Regina Seibel\n<b>Speaker link:</b> https://sites.northwestern.edu/ieh758/\n
 DTEND:20261005T203000Z
 LOCATION:RT 147
 DTSTART:20261005T191000Z
@@ -264,7 +264,7 @@ UID:ECO_SEMINAR-b0942a64-070a-5529-b021-c66be1454d3a
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\n<b>Speaker link:</b> http://rotman.utoronto.ca/programs/phd-program/phd-student-profiles/jordan-hutchings/\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\, Kay Saunders\n<b>Speaker link:</b> http://rotman.utoronto.ca/programs/phd-program/phd-student-profiles/jordan-hutchings/\n
 DTEND:20261008T174500Z
 LOCATION:GE 106
 DTSTART:20261008T164500Z
@@ -300,12 +300,12 @@ UID:ECO_SEMINAR-71c9d016-8368-5316-a206-f2a72880092b
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Empirical microeconomics
-DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/index/research/downloadSeminarFile/26002">The Mill Family Revisited: Outcomes and Evidence from the North Carolina Textile Industry</a>\n<b>Institution:</b> Applied micro practice job talk\n<b>Series:</b> Empirical microeconomics\n<b>Organizers:</b> Runjing Lu\, Tianyi Wang\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/i/person/gradStudent/1002675\n
+DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/research/seminars/26002/paper">The Mill Family Revisited: Outcomes and Evidence from the North Carolina Textile Industry</a>\n<b>Institution:</b> Applied micro practice job talk\n<b>Series:</b> Empirical microeconomics\n<b>Organizers:</b> Runjing Lu\, Tianyi Wang\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/i/person/gradStudent/1002675\n
 DTEND:20261013T193000Z
 LOCATION:GE 106
 DTSTART:20261013T181000Z
 SUMMARY:Rawnak Amin
-UID:ECO_SEMINAR-61d47794-379f-569f-aabe-4e16b1c8cf4a
+UID:ECO_SEMINAR-957fe7f2-976a-5caa-9be5-04060297c232
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Behavioural economics,ECO_SEMINAR
@@ -336,7 +336,7 @@ UID:ECO_SEMINAR-64f7a16e-5d85-55ff-a3ad-47174f7f1b31
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> Insure or Adapt? Household Balance Sheets and the Flood Risk Teadeoff\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> Insure or Adapt? Household Balance Sheets and the Flood Risk Teadeoff\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261015T190000Z
 LOCATION:GE 106
 DTSTART:20261015T181000Z
@@ -345,7 +345,7 @@ UID:ECO_SEMINAR-a2f74a6a-6128-565a-88b9-4071b57af5d0
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\, Kay Saunders\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261015T203000Z
 LOCATION:GE 106
 DTSTART:20261015T193000Z
@@ -363,7 +363,7 @@ UID:ECO_SEMINAR-02c7c652-31e0-5eff-908f-0c4b44fcde5f
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> The Carbon Paradox of Clean Incentives: Evidence from Ethanol\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Victor Aguirregabiria\n<b>Speaker link:</b> https://smhssalehi.com/\n
+DESCRIPTION:<b>Title:</b> The Carbon Paradox of Clean Incentives: Evidence from Ethanol\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Victor Aguirregabiria\, Regina Seibel\n<b>Speaker link:</b> https://smhssalehi.com/\n
 DTEND:20261019T203000Z
 LOCATION:RT 147
 DTSTART:20261019T191000Z
@@ -381,12 +381,12 @@ UID:ECO_SEMINAR-e0708209-8149-5fe1-9b6b-b621825c79de
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Empirical microeconomics
-DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/index/research/downloadSeminarFile/26017">Science under Inquisition: The allocation of talent in early modern Europe(joint with E. Dewitte\, F. Drago\, and G. Zanella)</a>\n<b>Institution:</b> Sciences économiques - Sciences Po\n<b>Series:</b> Empirical microeconomics\n<b>Organizers:</b> Runjing Lu\n<b>Speaker link:</b> https://sites.google.com/view/galbiatir1/\n
+DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/research/seminars/26017/paper">Science under Inquisition: The allocation of talent in early modern Europe(joint with E. Dewitte\, F. Drago\, and G. Zanella)</a>\n<b>Institution:</b> Sciences économiques - Sciences Po\n<b>Series:</b> Empirical microeconomics\n<b>Organizers:</b> Runjing Lu\n<b>Speaker link:</b> https://sites.google.com/view/galbiatir1/\n
 DTEND:20261020T193000Z
 LOCATION:GE 106
 DTSTART:20261020T181000Z
 SUMMARY:Roberto Galbiati
-UID:ECO_SEMINAR-b7cca830-cd6f-5a85-bcb0-c8eef85ba8d8
+UID:ECO_SEMINAR-1f7b1d8e-5ab4-5f28-98f1-deff00139418
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Behavioural economics,ECO_SEMINAR
@@ -399,7 +399,7 @@ UID:ECO_SEMINAR-acd57ed5-5f89-502c-ad4d-9264a4b980c0
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\n<b>Speaker link:</b> https://www.rotman.utoronto.ca/programs/phd-program/phd-student-profiles/xiaoxi-joyce-wang/\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\, Kay Saunders\n<b>Speaker link:</b> https://www.rotman.utoronto.ca/programs/phd-program/phd-student-profiles/xiaoxi-joyce-wang/\n
 DTEND:20261022T174500Z
 LOCATION:GE 106
 DTSTART:20261022T164500Z
@@ -408,7 +408,7 @@ UID:ECO_SEMINAR-76a15435-3e85-5429-a03c-d1cf822219e3
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> Does Carbon Pricing Clean the Air? Evidence from China’s Pilot ETS\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> Does Carbon Pricing Clean the Air? Evidence from China’s Pilot ETS\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261022T190000Z
 LOCATION:GE 106
 DTSTART:20261022T181000Z
@@ -417,12 +417,12 @@ UID:ECO_SEMINAR-cc8ffeee-2aa0-5c8e-8a75-f88db46f64aa
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Empirical microeconomics
-DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/index/research/downloadSeminarFile/26004">Immigration\, Internal Migration\, and the Rental Market</a>\n<b>Institution:</b> Applied micro practice job talk\n<b>Series:</b> Empirical microeconomics\n<b>Organizers:</b> Michael Baker\, Runjing Lu\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/person/faculty/2334\n
+DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/research/seminars/26004/paper">Immigration\, Internal Migration\, and the Rental Market</a>\n<b>Institution:</b> Applied micro practice job talk\n<b>Series:</b> Empirical microeconomics\n<b>Organizers:</b> Michael Baker\, Runjing Lu\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/person/faculty/2334\n
 DTEND:20261023T163000Z
 LOCATION:GE 106
 DTSTART:20261023T151000Z
 SUMMARY:Alison Cane
-UID:ECO_SEMINAR-8d0d677b-5630-5a8e-ad82-a08d0c5090c7
+UID:ECO_SEMINAR-1f4cae54-a2ba-5887-bc51-fe2360931270
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Econometrics
@@ -435,7 +435,7 @@ UID:ECO_SEMINAR-d0f81acd-b969-585f-a9c1-4112b3640783
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> Rare Disease Policy: The Role of Multi-Indication and Economies of Scope in Drug development(joint with Victor Aguirregabiria)\n<b>Institution:</b> McGill University\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Victor Aguirregabiria\n<b>Speaker link:</b> https://sites.google.com/view/fang-jie\n
+DESCRIPTION:<b>Title:</b> Rare Disease Policy: The Role of Multi-Indication and Economies of Scope in Drug development(joint with Victor Aguirregabiria)\n<b>Institution:</b> McGill University\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Victor Aguirregabiria\, Regina Seibel\n<b>Speaker link:</b> https://sites.google.com/view/fang-jie\n
 DTEND:20261026T203000Z
 LOCATION:RT 147
 DTSTART:20261026T191000Z
@@ -453,7 +453,7 @@ UID:ECO_SEMINAR-a880b40a-da57-530d-860d-0caeca70b80e
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\, Kay Saunders\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261029T171500Z
 LOCATION:GE 106
 DTSTART:20261029T164500Z
@@ -462,7 +462,7 @@ UID:ECO_SEMINAR-18d2e087-5a44-5ae1-a27d-03eb33192257
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\, Kay Saunders\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261029T174500Z
 LOCATION:GE 106
 DTSTART:20261029T171500Z
@@ -471,7 +471,7 @@ UID:ECO_SEMINAR-b27fb030-ed8f-5d5f-ae79-9bc0fd15a6df
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> The Carbon Paradox of Clean Incentives: Evidence from Ethanol\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> The Carbon Paradox of Clean Incentives: Evidence from Ethanol\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261029T193000Z
 LOCATION:GE 106
 DTSTART:20261029T181000Z
@@ -489,7 +489,7 @@ UID:ECO_SEMINAR-689151c4-c7d6-5d60-9580-58452933ad3f
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> Fewer Buyers\, Higher Pay? Monopsony and Product Market Power in the U.S. Publishing Industry\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Victor Aguirregabiria\n<b>Speaker link:</b> https://maximilianomachado.github.io/\n
+DESCRIPTION:<b>Title:</b> Fewer Buyers\, Higher Pay? Monopsony and Product Market Power in the U.S. Publishing Industry\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Victor Aguirregabiria\, Regina Seibel\n<b>Speaker link:</b> https://maximilianomachado.github.io/\n
 DTEND:20261102T213000Z
 LOCATION:RT 147
 DTSTART:20261102T201000Z
@@ -507,7 +507,7 @@ UID:ECO_SEMINAR-18784387-71b9-5f41-8a9a-16bc12880b8c
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Empirical microeconomics
-DESCRIPTION:<b>Title:</b> <a href="https://www.nber.org/papers/w35644">Where the Grass Seems Greener: Economic Misperceptions and Support for Democracy(joint with Daron Acemoglu\,  Guillermo Cruces\, Martin Fiszbein\, Gaston Garc)</a>\n<b>Institution:</b> McGill University\n<b>Series:</b> Empirical microeconomics\n<b>Organizers:</b> Arthur Blouin\, Robert Gillezeau\n<b>Speaker link:</b> https://www.ajzenman.com/\n
+DESCRIPTION:<b>Title:</b> <a href="https://www.nber.org/papers/w35644">Where the Grass Seems Greener: Economic Misperceptions and Support for Democracy(joint with Daron Acemoglu\,  Guillermo Cruces\, Martin Fiszbein\, Gaston Garc)</a>\n<b>Institution:</b> McGill University\n<b>Series:</b> Empirical microeconomics\n<b>Organizers:</b> Arthur Blouin\, Robert Gillezeau\, Kay Saunders\n<b>Speaker link:</b> https://www.ajzenman.com/\n
 DTEND:20261103T203000Z
 LOCATION:GE 106
 DTSTART:20261103T191000Z
@@ -543,7 +543,7 @@ UID:ECO_SEMINAR-9a226ff4-eb05-545d-9686-b94949810345
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\, Kay Saunders\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261105T184500Z
 LOCATION:GE 106
 DTSTART:20261105T174500Z
@@ -552,7 +552,7 @@ UID:ECO_SEMINAR-5123e66f-8abd-53a4-82d9-7e5000d655ed
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> Locating Climate-Vulnerable Populations by Satellite\n<b>Institution:</b> University of British Columbia\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.landfood.ubc.ca/jonathan-proctor/\n
+DESCRIPTION:<b>Title:</b> Locating Climate-Vulnerable Populations by Satellite\n<b>Institution:</b> University of British Columbia\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.landfood.ubc.ca/jonathan-proctor/\n
 DTEND:20261105T203000Z
 LOCATION:GE 106
 DTSTART:20261105T191000Z
@@ -579,7 +579,7 @@ UID:ECO_SEMINAR-46311935-d5b4-5f57-be18-b80705b33f60
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> How On-Demand Inputs Change Firm Production and Business Dynamism: The Case of Cloud Computing\n<b>Institution:</b> Stanford University\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Victor Aguirregabiria\n<b>Speaker link:</b> https://rebekahanne.github.io/\n
+DESCRIPTION:<b>Title:</b> How On-Demand Inputs Change Firm Production and Business Dynamism: The Case of Cloud Computing\n<b>Institution:</b> Stanford University\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Victor Aguirregabiria\, Regina Seibel\n<b>Speaker link:</b> https://rebekahanne.github.io/\n
 DTEND:20261109T213000Z
 LOCATION:RT 147
 DTSTART:20261109T201000Z
@@ -588,7 +588,7 @@ UID:ECO_SEMINAR-7f2bc53d-0878-5ff6-8e57-ff5e57e17e27
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Urban and real estate economics
-DESCRIPTION:<b>Title:</b> Segmentation and Returns on Rental Housing(joint with Jessie Handbury and Samuel Hughes)\n<b>Institution:</b> University of Pennsylvania\n<b>Series:</b> Urban and real estate economics\n<b>Organizers:</b> \n<b>Speaker link:</b> https://sites.google.com/view/benkeys/home\n
+DESCRIPTION:<b>Title:</b> Segmentation and Returns on Rental Housing(joint with Jessie Handbury and Samuel Hughes)\n<b>Institution:</b> University of Pennsylvania\n<b>Series:</b> Urban and real estate economics\n<b>Organizers:</b> Jeffrey Hicks\n<b>Speaker link:</b> https://sites.google.com/view/benkeys/home\n
 DTEND:20261110T170000Z
 LOCATION:RT 157
 DTSTART:20261110T154000Z
@@ -633,16 +633,16 @@ UID:ECO_SEMINAR-d5f5c5f6-0c21-50f1-a16f-6bdb212b0e29
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Financial economics
-DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/index/research/downloadSeminarFile/26146">CEO Ideology and Global Trade(joint with Mancy Luo\, Margarita Tsoutsoura)</a>\n<b>Institution:</b> Harvard Business School\n<b>Series:</b> Financial economics\n<b>Organizers:</b> Michael Boutros\, Runjing Lu\n<b>Speaker link:</b> https://sites.google.com/site/elikempf/\n
+DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/research/seminars/26146/paper">CEO Ideology and Global Trade(joint with Mancy Luo\, Margarita Tsoutsoura)</a>\n<b>Institution:</b> Harvard Business School\n<b>Series:</b> Financial economics\n<b>Organizers:</b> Michael Boutros\, Runjing Lu\n<b>Speaker link:</b> https://sites.google.com/site/elikempf/\n
 DTEND:20261111T203000Z
 LOCATION:GE 106
 DTSTART:20261111T191000Z
 SUMMARY:Elisabeth Kempf
-UID:ECO_SEMINAR-349159c8-5b2a-5cb7-9179-e46c7d605d37
+UID:ECO_SEMINAR-7e87961b-05b3-5355-8a86-10771844f120
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Special lecture
-DESCRIPTION:<b>Title:</b> Data-Driven Nests(joint with Kenneth Lai and Elena Manresa)\n<b>Institution:</b> Chicago Booth School of Business\n<b>Series:</b> Special lecture\n<b>Organizers:</b> Stephan Heblich\, Adriano Macedo\n<b>Speaker link:</b> https://www.milena-almagro.com/\n
+DESCRIPTION:<b>Title:</b> Data-Driven Nests(joint with Kenneth Lai and Elena Manresa)\n<b>Institution:</b> Chicago Booth School of Business\n<b>Series:</b> Special lecture\n<b>Organizers:</b> Stephan Heblich\n<b>Speaker link:</b> https://www.milena-almagro.com/\n
 DTEND:20261111T220000Z
 LOCATION:GE 106
 DTSTART:20261111T204000Z
@@ -660,7 +660,7 @@ UID:ECO_SEMINAR-5d3dcaa3-5171-5cb2-bd42-a13a45d69d58
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\, Kay Saunders\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261112T181500Z
 LOCATION:GE 106
 DTSTART:20261112T174500Z
@@ -669,7 +669,7 @@ UID:ECO_SEMINAR-639383b8-c0cc-5c66-9070-c618ba720674
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\, Kay Saunders\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261112T184500Z
 LOCATION:GE 106
 DTSTART:20261112T181500Z
@@ -678,7 +678,7 @@ UID:ECO_SEMINAR-1ad39c03-e576-54a9-9b60-b6029ea39b3d
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> Car and Trip Choices\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> Car and Trip Choices\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261112T193500Z
 LOCATION:GE 106
 DTSTART:20261112T191000Z
@@ -687,7 +687,7 @@ UID:ECO_SEMINAR-9390cd48-4202-55b5-9260-1b0d698bb442
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> How Public Policy Shapes Timber Harvesting Dynamics: Evidence from British Columbia\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> How Public Policy Shapes Timber Harvesting Dynamics: Evidence from British Columbia\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261112T200000Z
 LOCATION:GE 106
 DTSTART:20261112T193500Z
@@ -705,7 +705,7 @@ UID:ECO_SEMINAR-606bf7e7-85b7-57df-8321-f844a7e46cb8
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> Provider Choice and the Allocation of Healthcare Capacity: Evidence from Pharmacist Prescribing\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Victor Aguirregabiria\n<b>Speaker link:</b> https://www.rotman.utoronto.ca/programs/phd-program/phd-student-profiles/cameron-chahal/\n
+DESCRIPTION:<b>Title:</b> Provider Choice and the Allocation of Healthcare Capacity: Evidence from Pharmacist Prescribing\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Victor Aguirregabiria\, Regina Seibel\n<b>Speaker link:</b> https://www.rotman.utoronto.ca/programs/phd-program/phd-student-profiles/cameron-chahal/\n
 DTEND:20261116T213000Z
 LOCATION:RT 147
 DTSTART:20261116T201000Z
@@ -750,7 +750,7 @@ UID:ECO_SEMINAR-62cffed7-42fc-5943-8c02-4e750fe8ac3a
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\, Kay Saunders\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261119T181500Z
 LOCATION:GE 100
 DTSTART:20261119T174500Z
@@ -759,7 +759,7 @@ UID:ECO_SEMINAR-2e6a0d63-f31e-5b65-a2a7-6dac7d2849b0
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\n<b>Speaker link:</b> https://www.rotman.utoronto.ca/programs/phd-program/phd-student-profiles/ziwei-wang/\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\, Kay Saunders\n<b>Speaker link:</b> https://www.rotman.utoronto.ca/programs/phd-program/phd-student-profiles/ziwei-wang/\n
 DTEND:20261119T184500Z
 LOCATION:GE 106
 DTSTART:20261119T181500Z
@@ -768,7 +768,7 @@ UID:ECO_SEMINAR-b2c01f96-1356-5385-898f-65b95ce5d1b2
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> <a href="https://larspeterhansen.org/wp-content/uploads/2026/10/Mitigation_10-6_main.pdf">Uncertainty\, Social Valuation\, and Climate Change Policy(joint with Michael Barnett\, William Brock\, and Hong Zhang)</a>\n<b>Institution:</b> University of Chicago\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.chicagobooth.edu/faculty/directory/h/lars-hansen\n
+DESCRIPTION:<b>Title:</b> <a href="https://larspeterhansen.org/wp-content/uploads/2026/10/Mitigation_10-6_main.pdf">Uncertainty\, Social Valuation\, and Climate Change Policy(joint with Michael Barnett\, William Brock\, and Hong Zhang)</a>\n<b>Institution:</b> University of Chicago\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.chicagobooth.edu/faculty/directory/h/lars-hansen\n
 DTEND:20261119T203000Z
 LOCATION:GE 106
 DTSTART:20261119T191000Z
@@ -786,7 +786,7 @@ UID:ECO_SEMINAR-cdf2e754-1420-5103-91f7-b57d73691e64
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> Assortment Policy: How Far Can It Move Consumption?\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Victor Aguirregabiria\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/i/person/gradStudent/1002691\n
+DESCRIPTION:<b>Title:</b> Assortment Policy: How Far Can It Move Consumption?\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Victor Aguirregabiria\, Regina Seibel\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/i/person/gradStudent/1002691\n
 DTEND:20261123T213000Z
 LOCATION:RT 147
 DTSTART:20261123T201000Z
@@ -795,7 +795,7 @@ UID:ECO_SEMINAR-e947acb8-dca6-5bed-a45b-1c5f03b10a30
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Urban and real estate economics
-DESCRIPTION:<b>Title:</b> Who Sells the Rate? Homebuilder Captive Finance and Mortgage Rate Discounts\n<b>Institution:</b> Indiana University\n<b>Series:</b> Urban and real estate economics\n<b>Organizers:</b> \n<b>Speaker link:</b> https://sites.google.com/view/seoheekim\n
+DESCRIPTION:<b>Title:</b> Who Sells the Rate? Homebuilder Captive Finance and Mortgage Rate Discounts\n<b>Institution:</b> Indiana University\n<b>Series:</b> Urban and real estate economics\n<b>Organizers:</b> Jeffrey Hicks\n<b>Speaker link:</b> https://sites.google.com/view/seoheekim\n
 DTEND:20261124T170000Z
 LOCATION:RT 157
 DTSTART:20261124T154000Z
@@ -804,7 +804,7 @@ UID:ECO_SEMINAR-dbcca1a1-2ecc-5b17-a7fe-39a02c61d214
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Empirical microeconomics
-DESCRIPTION:<b>Title:</b> The Market for Antibiotics: Sorting\, Signals\, and Regulation in Western Kenya(joint with Michael Dinerstein and Younggeun Yoo)\n<b>Institution:</b> University of Chicago\n<b>Series:</b> Empirical microeconomics\n<b>Organizers:</b> Arthur Blouin\, Robert Gillezeau\, Adriano Macedo\, Roman Zarate\n<b>Speaker link:</b> https://sites.google.com/view/annekaring/home?pli=1&authuser=0\n
+DESCRIPTION:<b>Title:</b> The Market for Antibiotics: Sorting\, Signals\, and Regulation in Western Kenya(joint with Michael Dinerstein and Younggeun Yoo)\n<b>Institution:</b> University of Chicago\n<b>Series:</b> Empirical microeconomics\n<b>Organizers:</b> Arthur Blouin\, Robert Gillezeau\, Roman Zarate\n<b>Speaker link:</b> https://sites.google.com/view/annekaring/home?pli=1&authuser=0\n
 DTEND:20261124T203000Z
 LOCATION:GE 106
 DTSTART:20261124T191000Z
@@ -831,7 +831,7 @@ UID:ECO_SEMINAR-4ca35ef2-22d2-51f3-864a-0f68b662ca95
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\, Kay Saunders\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261126T181500Z
 LOCATION:GE 106
 DTSTART:20261126T174500Z
@@ -840,7 +840,7 @@ UID:ECO_SEMINAR-78ae65b7-c74f-5a35-a84e-cd14f0e13e5d
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\, Kay Saunders\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261126T184500Z
 LOCATION:GE 106
 DTSTART:20261126T181500Z
@@ -849,7 +849,7 @@ UID:ECO_SEMINAR-f9f7688e-070d-53a7-8b58-e4cf1d804f6f
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> Transportation Network Investment Under Climate Risk\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> Transportation Network Investment Under Climate Risk\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261126T200000Z
 LOCATION:GE 106
 DTSTART:20261126T191000Z
@@ -858,25 +858,25 @@ UID:ECO_SEMINAR-b29fe345-4acc-5d55-b672-d6bba6f1a893
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Empirical microeconomics
-DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/index/research/downloadSeminarFile/26020">Do Active Labour Market Programs Help Disadvantaged Populations? Evidence from Linked Income Assistance Records(joint with Vince Hopkins\, Sebastian Melo-Martin\, Ada Litvinov\, and Shan Wei)</a>\n<b>Institution:</b> University of Saskatchewan\n<b>Series:</b> Empirical microeconomics\n<b>Organizers:</b> Eva Vivalt\n<b>Speaker link:</b> https://www.kellyfoley.org/\n
+DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/research/seminars/26020/paper">Do Active Labour Market Programs Help Disadvantaged Populations? Evidence from Linked Income Assistance Records(joint with Vince Hopkins\, Sebastian Melo-Martin\, Ada Litvinov\, and Shan Wei)</a>\n<b>Institution:</b> University of Saskatchewan\n<b>Series:</b> Empirical microeconomics\n<b>Organizers:</b> Eva Vivalt\n<b>Speaker link:</b> https://www.kellyfoley.org/\n
 DTEND:20261127T173000Z
 LOCATION:GE 106
 DTSTART:20261127T161000Z
 SUMMARY:Kelly Foley
-UID:ECO_SEMINAR-2c2d4f99-2e22-5d6d-9028-e8efdeaa3b77
+UID:ECO_SEMINAR-09eaab02-64db-5b52-af02-9a0ddf7d272c
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,International trade
-DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/index/research/downloadSeminarFile/26565">Optimal Dynamic Spatial Policy(joint with Eric Donald and Masao Fukui)</a>\n<b>Institution:</b> Boston University\n<b>Series:</b> International trade\n<b>Organizers:</b> Peter Morrow\n<b>Speaker link:</b> https://sites.google.com/view/yuhei-miyauchi/home\n
+DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/research/seminars/26565/paper">Optimal Dynamic Spatial Policy(joint with Eric Donald and Masao Fukui)</a>\n<b>Institution:</b> Boston University\n<b>Series:</b> International trade\n<b>Organizers:</b> Peter Morrow\n<b>Speaker link:</b> https://sites.google.com/view/yuhei-miyauchi/home\n
 DTEND:20261127T203000Z
 LOCATION:GE 106
 DTSTART:20261127T190000Z
 SUMMARY:Yuhei Miyauchi
-UID:ECO_SEMINAR-ae3bccc1-33d8-532b-bbeb-9ead69a29afd
+UID:ECO_SEMINAR-ef4869c9-3638-585e-b5d7-18a27c7418be
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> <a href="https://www.dropbox.com/scl/fi/rb75ipotzvzff2h3nmnmm/jmp.pdf?rlkey=qxf6mu67jd906nj59nx4kegeg&st=ndprsr6l&e=1&dl=0">Collusion beyond Prices: Product Variety and Welfare in the LCD Panel Industry</a>\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Victor Aguirregabiria\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudent/1002356\n
+DESCRIPTION:<b>Title:</b> <a href="https://www.dropbox.com/scl/fi/rb75ipotzvzff2h3nmnmm/jmp.pdf?rlkey=qxf6mu67jd906nj59nx4kegeg&st=ndprsr6l&e=1&dl=0">Collusion beyond Prices: Product Variety and Welfare in the LCD Panel Industry</a>\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Victor Aguirregabiria\, Regina Seibel\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudent/1002356\n
 DTEND:20261130T213000Z
 LOCATION:RT 147
 DTSTART:20261130T201000Z
@@ -903,7 +903,7 @@ UID:ECO_SEMINAR-a7a7050e-f80c-548b-b2d3-d82835584a1a
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\, Kay Saunders\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261203T181500Z
 LOCATION:GE 106
 DTSTART:20261203T174500Z
@@ -912,7 +912,7 @@ UID:ECO_SEMINAR-6a449964-2a63-5e5e-b62d-e7c66034f363
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> The Hidden Costs of the Plastic Waste Trade\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> The Hidden Costs of the Plastic Waste Trade\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261203T200000Z
 LOCATION:GE 106
 DTSTART:20261203T191000Z
@@ -921,12 +921,12 @@ UID:ECO_SEMINAR-e04170ef-2f50-52f8-bf16-ec4b35db0211
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Empirical microeconomics
-DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/index/research/downloadSeminarFile/26404">Regulating Out-of-Network Hospital Payments: Disagreement Payoffs\, Negotiated Prices\, and Access(joint with Nicholas Tilipman)</a>\n<b>Institution:</b> University of Rochester\n<b>Series:</b> Empirical microeconomics\n<b>Organizers:</b> Kory Kroft\, Adriano Macedo\n<b>Speaker link:</b> https://simon.rochester.edu/faculty/elena-prager\n
+DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/research/seminars/26404/paper">Regulating Out-of-Network Hospital Payments: Disagreement Payoffs\, Negotiated Prices\, and Access(joint with Nicholas Tilipman)</a>\n<b>Institution:</b> University of Rochester\n<b>Series:</b> Empirical microeconomics\n<b>Organizers:</b> Kory Kroft\n<b>Speaker link:</b> https://simon.rochester.edu/faculty/elena-prager\n
 DTEND:20261203T213000Z
 LOCATION:GE 106
 DTSTART:20261203T201000Z
 SUMMARY:Elena Prager
-UID:ECO_SEMINAR-db87b0f1-5d17-539a-ac7d-e7d1ffc772e3
+UID:ECO_SEMINAR-a79bc544-b0bc-58ce-9d1d-f476f8f1db94
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Empirical microeconomics
@@ -939,7 +939,7 @@ UID:ECO_SEMINAR-da65fb08-a1ec-5a99-b9f8-aa8e7c3da7d7
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Urban and real estate economics
-DESCRIPTION:<b>Title:</b> <a href="https://opportunityinsights.org/wp-content/uploads/2025/09/HopeVI_Paper.pdf">Creating High-Opportunity Neighborhoods: Evidence from the HOPE VI Program(joint with R. Chetty\, R. Diamond\, T. Foster\, L. Katz\, S. Porter\, L. Tach)</a>\n<b>Institution:</b> Opportunity Insights\, Harvard\n<b>Series:</b> Urban and real estate economics\n<b>Organizers:</b> \n<b>Speaker link:</b> https://www.matthewstaiger.com\n
+DESCRIPTION:<b>Title:</b> <a href="https://opportunityinsights.org/wp-content/uploads/2025/09/HopeVI_Paper.pdf">Creating High-Opportunity Neighborhoods: Evidence from the HOPE VI Program(joint with R. Chetty\, R. Diamond\, T. Foster\, L. Katz\, S. Porter\, L. Tach)</a>\n<b>Institution:</b> Opportunity Insights\, Harvard\n<b>Series:</b> Urban and real estate economics\n<b>Organizers:</b> Jeffrey Hicks\n<b>Speaker link:</b> https://www.matthewstaiger.com\n
 DTEND:20261208T170000Z
 LOCATION:RT 157
 DTSTART:20261208T154000Z
@@ -975,7 +975,7 @@ UID:ECO_SEMINAR-c19de5e1-f4ba-5733-8149-8009ab37ac4b
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Industrial organization
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\n<b>Speaker link:</b> https://www.rotman.utoronto.ca/programs/phd-program/phd-student-profiles/shiqi-xiang/\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Industrial organization\n<b>Organizers:</b> Mitsuru Igami\, Kay Saunders\n<b>Speaker link:</b> https://www.rotman.utoronto.ca/programs/phd-program/phd-student-profiles/shiqi-xiang/\n
 DTEND:20261210T181500Z
 LOCATION:GE 106
 DTSTART:20261210T174500Z
@@ -984,7 +984,7 @@ UID:ECO_SEMINAR-e6af3b20-beaa-59e9-93b2-3b7bec984552
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> The Effect of Local Elections on Deforestation\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
+DESCRIPTION:<b>Title:</b> The Effect of Local Elections on Deforestation\n<b>Institution:</b> University of Toronto\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://www.economics.utoronto.ca/index.php/index/person/gradStudents/3\n
 DTEND:20261210T200000Z
 LOCATION:GE 106
 DTSTART:20261210T191000Z
@@ -1002,7 +1002,7 @@ UID:ECO_SEMINAR-43842001-665e-57e6-a173-f79e7e1f0450
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> UC Berkeley\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> http://www.tammacarleton.com/\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> UC Berkeley\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> http://www.tammacarleton.com/\n
 DTEND:20270204T203000Z
 LOCATION:GE 106
 DTSTART:20270204T191000Z
@@ -1011,7 +1011,7 @@ UID:ECO_SEMINAR-e64e9a56-4ef4-5d27-8c9f-4304faa3fda5
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> Massachusetts Institute of Technology\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://economics.mit.edu/people/faculty/jacob-moscona\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> Massachusetts Institute of Technology\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://economics.mit.edu/people/faculty/jacob-moscona\n
 DTEND:20270211T203000Z
 LOCATION:GE 106
 DTSTART:20270211T191000Z
@@ -1020,7 +1020,7 @@ UID:ECO_SEMINAR-29bff2f5-07b4-57ef-a393-88fa05f19996
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Urban and real estate economics
-DESCRIPTION:<b>Title:</b> TBA\n<b>Institution:</b> University of North Dakota\n<b>Series:</b> Urban and real estate economics\n<b>Organizers:</b> \n<b>Speaker link:</b> https://sites.google.com/site/alinaarefeva/home\n
+DESCRIPTION:<b>Title:</b> TBA\n<b>Institution:</b> University of North Dakota\n<b>Series:</b> Urban and real estate economics\n<b>Organizers:</b> Jeffrey Hicks\n<b>Speaker link:</b> https://sites.google.com/site/alinaarefeva/home\n
 DTEND:20270223T170000Z
 LOCATION:RT 157
 DTSTART:20270223T154000Z
@@ -1029,7 +1029,7 @@ UID:ECO_SEMINAR-024e06bd-6309-5d21-8c52-5505c666e7a0
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Illinois at Urbana-Champaign\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://deryugina.com/\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Illinois at Urbana-Champaign\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://deryugina.com/\n
 DTEND:20270225T203000Z
 LOCATION:GE 106
 DTSTART:20270225T191000Z
@@ -1047,7 +1047,7 @@ UID:ECO_SEMINAR-c9df2362-115f-5418-8324-b54a74455778
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Urban and real estate economics
-DESCRIPTION:<b>Title:</b> <a href="https://vrollet.github.io/files/city_structure.pdf">Zoning and the Dynamics of Urban Redevelopment</a>\n<b>Institution:</b> Stanford University\n<b>Series:</b> Urban and real estate economics\n<b>Organizers:</b> \n<b>Speaker link:</b> https://sites.google.com/site/vjrollet/home\n
+DESCRIPTION:<b>Title:</b> <a href="https://vrollet.github.io/files/city_structure.pdf">Zoning and the Dynamics of Urban Redevelopment</a>\n<b>Institution:</b> Stanford University\n<b>Series:</b> Urban and real estate economics\n<b>Organizers:</b> Jeffrey Hicks\n<b>Speaker link:</b> https://sites.google.com/site/vjrollet/home\n
 DTEND:20270302T170000Z
 LOCATION:RT 157
 DTSTART:20270302T154000Z
@@ -1065,7 +1065,7 @@ UID:ECO_SEMINAR-38a2bdf8-d74e-55c3-b33b-bb3505786dae
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Financial economics
-DESCRIPTION:<b>Title:</b> TBD\n<b>Institution:</b> University of Chicago\n<b>Series:</b> Financial economics\n<b>Organizers:</b> Michael Boutros\, Adriano Macedo\, Anton Tsoy\n<b>Speaker link:</b> https://www.antoniocoppola.org/\n
+DESCRIPTION:<b>Title:</b> TBD\n<b>Institution:</b> University of Chicago\n<b>Series:</b> Financial economics\n<b>Organizers:</b> Michael Boutros\, Anton Tsoy\n<b>Speaker link:</b> https://www.antoniocoppola.org/\n
 DTEND:20270303T203000Z
 LOCATION:GE 106
 DTSTART:20270303T190000Z
@@ -1092,7 +1092,7 @@ UID:ECO_SEMINAR-985bd66b-055c-5928-a507-938188308e3b
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> UC Berkeley\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://sites.google.com/site/bkelseyjack\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> UC Berkeley\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://sites.google.com/site/bkelseyjack\n
 DTEND:20270311T203000Z
 LOCATION:GE 106
 DTSTART:20270311T191000Z
@@ -1101,7 +1101,7 @@ UID:ECO_SEMINAR-46bdf984-5566-5e4f-8f57-60bc0850ccda
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> Stanford University\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Industrial organization\, Yizhou Jin\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://shanjunli6.github.io/\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> Stanford University\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Industrial organization\, Yizhou Jin\, Kay Saunders\, Regina Seibel\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://shanjunli6.github.io/\n
 DTEND:20270315T203000Z
 LOCATION:RT 147
 DTSTART:20270315T191000Z
@@ -1137,7 +1137,7 @@ UID:ECO_SEMINAR-f9b75280-b930-58d1-89ad-7457e159e189
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Urban and real estate economics
-DESCRIPTION:<b>Title:</b> TBA\n<b>Institution:</b> UQAM\n<b>Series:</b> Urban and real estate economics\n<b>Organizers:</b> \n<b>Speaker link:</b> https://sites.google.com/view/kristianbehrens/home\n
+DESCRIPTION:<b>Title:</b> TBA\n<b>Institution:</b> UQAM\n<b>Series:</b> Urban and real estate economics\n<b>Organizers:</b> Jeffrey Hicks\n<b>Speaker link:</b> https://sites.google.com/view/kristianbehrens/home\n
 DTEND:20270323T160000Z
 LOCATION:RT 157
 DTSTART:20270323T144000Z
@@ -1182,7 +1182,7 @@ UID:ECO_SEMINAR-7b541463-54b8-5404-a545-5e2ed64d8994
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Urban and real estate economics
-DESCRIPTION:<b>Title:</b> <a href="https://leonardodamico.github.io/papers/angelova_damico_mortgages.pdf">The Making of a National Mortgage Market and its Effects on American Cities(joint with Victoria Angelova)</a>\n<b>Institution:</b> University of Chicago\, Booth\n<b>Series:</b> Urban and real estate economics\n<b>Organizers:</b> \n<b>Speaker link:</b> https://leonardodamico.github.io\n
+DESCRIPTION:<b>Title:</b> <a href="https://leonardodamico.github.io/papers/angelova_damico_mortgages.pdf">The Making of a National Mortgage Market and its Effects on American Cities(joint with Victoria Angelova)</a>\n<b>Institution:</b> University of Chicago\, Booth\n<b>Series:</b> Urban and real estate economics\n<b>Organizers:</b> Jeffrey Hicks\n<b>Speaker link:</b> https://leonardodamico.github.io\n
 DTEND:20270406T160000Z
 LOCATION:RT 157
 DTSTART:20270406T144000Z
@@ -1209,7 +1209,7 @@ UID:ECO_SEMINAR-f38668a4-766a-52b7-95c4-f9014cd7bd28
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> UC Berkeley\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://w-reed-walker.com/\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> UC Berkeley\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://w-reed-walker.com/\n
 DTEND:20270408T193000Z
 LOCATION:GE 106
 DTSTART:20270408T181000Z
@@ -1218,7 +1218,7 @@ UID:ECO_SEMINAR-62e2e7f3-7a16-5122-b4c3-d53378440b15
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Urban and real estate economics
-DESCRIPTION:<b>Title:</b> TBA\n<b>Institution:</b> University of California\, Santa Cruz\n<b>Series:</b> Urban and real estate economics\n<b>Organizers:</b> \n<b>Speaker link:</b> https://www.uiuc-bdeep.org\n
+DESCRIPTION:<b>Title:</b> TBA\n<b>Institution:</b> University of California\, Santa Cruz\n<b>Series:</b> Urban and real estate economics\n<b>Organizers:</b> Jeffrey Hicks\n<b>Speaker link:</b> https://www.uiuc-bdeep.org\n
 DTEND:20270413T160000Z
 LOCATION:RT 157
 DTSTART:20270413T144000Z
@@ -1227,7 +1227,7 @@ UID:ECO_SEMINAR-04d7695a-be0b-5fd5-a0c8-5f3bc9494e8e
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Empirical microeconomics
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> Simon Fraser University\n<b>Series:</b> Empirical microeconomics\n<b>Organizers:</b> Robert Gillezeau\n<b>Speaker link:</b> https://sites.google.com/view/fernandoaragon/home\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> Simon Fraser University\n<b>Series:</b> Empirical microeconomics\n<b>Organizers:</b> Robert Gillezeau\, Kay Saunders\n<b>Speaker link:</b> https://sites.google.com/view/fernandoaragon/home\n
 DTEND:20270413T193000Z
 LOCATION:GE 106
 DTSTART:20270413T181000Z
