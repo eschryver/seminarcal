@@ -7,7 +7,7 @@ import requests
 from bs4 import BeautifulSoup, Tag
 from ics import Calendar, Event
 
-URL = "https://www.economics.utoronto.ca/index.php/index/research/seminars?dateRange=2026&seriesId=0"
+URL = "https://www.economics.utoronto.ca/research/seminars?dateRange=2026"
 TORONTO_TZ = ZoneInfo("America/Toronto")
 SERIES_TAG = "ECO_SEMINAR"
 UID_NAMESPACE = uuid.UUID("b59e11d6-02b2-4d26-9e9b-4c233a33e313")
@@ -91,35 +91,51 @@ def parse_datetime_location(
     return start_datetime, end_datetime, location
 
 
+def normalize_paper_link(href: str) -> str:
+    """Map the site's new paper URL back to the form it had before the redesign.
+
+    The site now links papers as ``research/seminars/N/paper``; it previously
+    used ``index.php/research/seminars/N/paper``. Both resolve to the same
+    file. The link is part of each event's UID, so keep the old form to avoid
+    changing UIDs (which would duplicate events in subscribed calendars).
+    """
+    m = re.fullmatch(r"(https?://www\.economics\.utoronto\.ca)/research/seminars/(\d+)/paper", href)
+    if m:
+        return f"{m.group(1)}/index.php/research/seminars/{m.group(2)}/paper"
+    return href
+
+
+def visible_text(tag: Tag) -> str:
+    """Return *tag*'s text with ``aria-hidden`` decorations removed and whitespace collapsed."""
+    tag = BeautifulSoup(str(tag), "html.parser")
+    for hidden in tag.find_all(attrs={"aria-hidden": "true"}):
+        hidden.decompose()
+    return re.sub(r"\s+", " ", tag.get_text()).strip()
+
+
 def extract_series_and_organizers(
     card: Tag,
 ) -> tuple[str, str, list[str]]:
     """Extract the seminar series name and organizer list from a card element.
 
-    Looks for ``div.block`` elements whose text contains ``"Series:"`` or
-    ``"Organizer(s):"``. If the series name appears in the organizer list it is
-    removed to avoid duplication.
+    The first ``a.pd-tag`` is the series. Any further series tags (co-hosting
+    series) are listed before the people in the ``Organizer(s):`` meta line,
+    matching how the old site presented them.
 
     Args:
-        card: A ``div.card-body`` BeautifulSoup tag.
+        card: A ``li.pd-card`` BeautifulSoup tag.
 
     Returns:
         A ``(series, organizers_string, organizer_list)`` tuple where
         *organizers_string* is a comma-joined version of *organizer_list*.
     """
-    series = ""
-    organizer_list: list[str] = []
+    tags = [a.get_text(strip=True) for a in card.select("div.pd-tags a.pd-tag")]
+    series = tags[0] if tags else ""
+    organizer_list: list[str] = tags[1:]
 
-    for block in card.find_all("div", class_="block"):
-        block_text = block.get_text(" ", strip=True)
-
-        if "Series:" in block_text:
-            link = block.find("a")
-            if link:
-                series = link.get_text(strip=True)
-
-        if "Organizer" in block_text:
-            organizer_list = [a.get_text(strip=True) for a in block.find_all("a")]
+    for meta in card.find_all("div", class_="pd-meta"):
+        if meta.get_text(" ", strip=True).startswith("Organizer"):
+            organizer_list += [a.get_text(strip=True) for a in meta.find_all("a")]
 
     if series and series in organizer_list:
         organizer_list = [o for o in organizer_list if o != series]
@@ -133,14 +149,14 @@ def extract_series_and_organizers(
 SeminarDict = dict[str, str | datetime | bool | list[str] | None]
 
 def parse_seminar_card(card: Tag) -> SeminarDict | None:
-    """Parse a single ``div.card-body`` element into a seminar data dict.
+    """Parse a single ``li.pd-card`` element into a seminar data dict.
 
-    Cancellation is detected via a ``<s>`` (strikethrough) tag or an ``<i>``
-    tag containing the word "cancelled" inside the speaker ``<h5>``. The title
-    is prefixed with ``"CANCELLED: "`` when applicable.
+    Cancellation is detected via the ``is-cancelled`` class on the card (or a
+    "Cancelled" tag). The title is prefixed with ``"CANCELLED: "`` when
+    applicable.
 
     Args:
-        card: A ``div.card-body`` BeautifulSoup tag.
+        card: A ``li.pd-card`` BeautifulSoup tag.
 
     Returns:
         A dict with keys ``title``, ``speaker``, ``start``, ``end``,
@@ -148,37 +164,53 @@ def parse_seminar_card(card: Tag) -> SeminarDict | None:
         ``title_link``, ``cancelled``, and ``_organizer_list``, or ``None``
         if the card is missing required fields.
     """
-    is_cancelled = False
+    is_cancelled = "is-cancelled" in (card.get("class") or []) or any(
+        "cancel" in t.get_text(strip=True).lower() for t in card.select("span.pd-tag")
+    )
+
     speaker = ""
     speaker_link = ""
-
-    speaker_tag = card.find("h5")
+    speaker_tag = card.find("h3")
     if isinstance(speaker_tag, Tag):
-        if speaker_tag.find("s"):
-            is_cancelled = True
-
-        cancelled_i = speaker_tag.find("i")
-        if isinstance(cancelled_i, Tag) and "cancel" in cancelled_i.get_text(strip=True).lower():
-            is_cancelled = True
-
-        speaker = re.sub(r"\bCancelled\b", "", speaker_tag.get_text(" ", strip=True), flags=re.I).strip()
-
+        speaker = speaker_tag.get_text(" ", strip=True)
         speaker_link_tag = speaker_tag.find("a")
         speaker_link = speaker_link_tag.get("href", "") if isinstance(speaker_link_tag, Tag) else ""
 
-    title_tag = card.find("h6")
-    title = title_tag.get_text(strip=True) if title_tag else ""
-    title_link_tag = title_tag.find("a") if title_tag else None
-    title_link = title_link_tag.get("href", "") if isinstance(title_link_tag, Tag) else ""
+    institution_tag = card.find("div", class_="pd-title")
+    institution = safe_text(institution_tag if isinstance(institution_tag, Tag) else None)
+    if institution:
+        speaker = f"{speaker} ({institution})"
+
+    title = ""
+    title_link = ""
+    paper_tag = card.find("p", class_="pd-paper")
+    if isinstance(paper_tag, Tag):
+        co_tag = paper_tag.find("span", class_="pd-co")
+        coauthors = ""
+        if isinstance(co_tag, Tag):
+            co_tag.extract()
+            for hidden in co_tag.find_all(class_="pd-hidden"):
+                hidden.decompose()
+            coauthors = co_tag.get_text().strip()
+        title = paper_tag.get_text().strip()
+        if coauthors:
+            # Old site format: "Title(joint with A and B)"
+            title += f"({coauthors[:1].lower()}{coauthors[1:]})"
+        title_link_tag = paper_tag.find("a")
+        if isinstance(title_link_tag, Tag):
+            title_link = normalize_paper_link(title_link_tag.get("href", ""))
 
     if is_cancelled:
         title = f"CANCELLED: {title}"
 
-    date_tag = card.find("span", style="font-weight:500")
+    # Rebuild the old "Weekday, Month D YYYY HH:MM–HH:MM, Location" string.
+    date_tag = card.select_one("time.pd-date span.pd-hidden")
+    meta_tag = card.find("div", class_="pd-meta")
     date_str = safe_text(date_tag if isinstance(date_tag, Tag) else None)
-    if not date_str:
+    if not date_str or not isinstance(meta_tag, Tag):
         print("Skipping item with no date:", title)
         return None
+    date_str = f"{date_str} {visible_text(meta_tag)}"
 
     start_dt, end_dt, location = parse_datetime_location(date_str)
     if not start_dt:
@@ -322,15 +354,16 @@ def serialize_sorted(cal: Calendar) -> str:
 def main() -> None:
     """Scrape the UofT Economics seminar page and write ``seminars.ics``.
 
-    Fetches :data:`URL`, parses every ``div.card-body`` card, builds an iCal
+    Fetches :data:`URL`, parses every ``li.pd-card`` card, builds an iCal
     calendar, and writes it to ``seminars.ics`` in the current directory.
     """
     soup = fetch_page(URL)
 
-    bodies = soup.find_all("div", class_="card-body")
-    if bodies:
-        # print(bodies[0].prettify())
-        pass
+    bodies = soup.select("li.pd-card")
+    if not bodies:
+        # Fail loudly rather than overwrite seminars.ics with an empty calendar
+        # if the site layout changes again.
+        raise SystemExit("No seminar cards (li.pd-card) found; has the page layout changed?")
 
     seminars: list[SeminarDict] = []
     for item in bodies:
