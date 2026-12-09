@@ -993,12 +993,12 @@ UID:ECO_SEMINAR-b8458cdf-83aa-514f-b700-e47c0e11ea11
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:ECO_SEMINAR,Economic theory
-DESCRIPTION:<b>Title:</b> TBA\n<b>Institution:</b> National University of Singapore\n<b>Series:</b> Economic theory\n<b>Organizers:</b> Zi Yang Kang\, Xianwen Shi\n<b>Speaker link:</b> https://www.qiangfueconomics.net/\n
+DESCRIPTION:<b>Title:</b> <a href="https://www.economics.utoronto.ca/index.php/research/seminars/26119/paper">On the Nature of Effort Incentives in Dynamic Multi-Battle Contests(joint with Shanglyu Deng\, Junchi Li\, and Zenan Wu)</a>\n<b>Institution:</b> National University of Singapore\n<b>Series:</b> Economic theory\n<b>Organizers:</b> Zi Yang Kang\, Xianwen Shi\n<b>Speaker link:</b> https://www.qiangfueconomics.net/\n
 DTEND:20270126T173000Z
 LOCATION:GE 106
 DTSTART:20270126T161000Z
 SUMMARY:Qiang Fu
-UID:ECO_SEMINAR-43842001-665e-57e6-a173-f79e7e1f0450
+UID:ECO_SEMINAR-fe49b6f8-e135-5d9b-9b0b-e832d4c5c7bf
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
