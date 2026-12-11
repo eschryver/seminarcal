@@ -1002,7 +1002,7 @@ UID:ECO_SEMINAR-fe49b6f8-e135-5d9b-9b0b-e832d4c5c7bf
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> UC Berkeley\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> http://www.tammacarleton.com/\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> UC Berkeley\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> http://www.tammacarleton.com/\n
 DTEND:20270204T203000Z
 LOCATION:GE 106
 DTSTART:20270204T191000Z
@@ -1011,7 +1011,7 @@ UID:ECO_SEMINAR-e64e9a56-4ef4-5d27-8c9f-4304faa3fda5
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> Massachusetts Institute of Technology\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Development economics\, Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://economics.mit.edu/people/faculty/jacob-moscona\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> Massachusetts Institute of Technology\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Development economics\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://economics.mit.edu/people/faculty/jacob-moscona\n
 DTEND:20270211T203000Z
 LOCATION:GE 106
 DTSTART:20270211T191000Z
@@ -1029,7 +1029,7 @@ UID:ECO_SEMINAR-024e06bd-6309-5d21-8c52-5505c666e7a0
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Illinois at Urbana-Champaign\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Empirical microeconomics\, Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://deryugina.com/\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> University of Illinois at Urbana-Champaign\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Empirical microeconomics\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://deryugina.com/\n
 DTEND:20270225T203000Z
 LOCATION:GE 106
 DTSTART:20270225T191000Z
@@ -1092,7 +1092,7 @@ UID:ECO_SEMINAR-985bd66b-055c-5928-a507-938188308e3b
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> UC Berkeley\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Development economics\, Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://sites.google.com/site/bkelseyjack\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> UC Berkeley\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Development economics\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://sites.google.com/site/bkelseyjack\n
 DTEND:20270311T203000Z
 LOCATION:GE 106
 DTSTART:20270311T191000Z
@@ -1101,7 +1101,7 @@ UID:ECO_SEMINAR-46bdf984-5566-5e4f-8f57-60bc0850ccda
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> Stanford University\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Industrial organization\, Yizhou Jin\, Kay Saunders\, Regina Seibel\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://shanjunli6.github.io/\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> Stanford University\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Industrial organization\, Yizhou Jin\, Regina Seibel\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://shanjunli6.github.io/\n
 DTEND:20270315T203000Z
 LOCATION:RT 147
 DTSTART:20270315T191000Z
@@ -1209,7 +1209,7 @@ UID:ECO_SEMINAR-f38668a4-766a-52b7-95c4-f9014cd7bd28
 END:VEVENT
 BEGIN:VEVENT
 CATEGORIES:Climate economics,ECO_SEMINAR
-DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> UC Berkeley\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Kay Saunders\, Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://w-reed-walker.com/\n
+DESCRIPTION:<b>Title:</b> TBC\n<b>Institution:</b> UC Berkeley\n<b>Series:</b> Climate economics\n<b>Organizers:</b> Christoph Semken\, Jeffrey Sun\n<b>Speaker link:</b> https://w-reed-walker.com/\n
 DTEND:20270408T193000Z
 LOCATION:GE 106
 DTSTART:20270408T181000Z
